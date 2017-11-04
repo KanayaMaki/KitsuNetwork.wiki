@@ -1,4 +1,4 @@
-Welcome to the KitsuNetwork wiki!
+# Welcome to the KitsuNetwork wiki!
 
 1A
 2B
